@@ -1,1 +1,1 @@
-Welcome to the UUGear wiki!
+[If you need some help on setting up the environment, please read this.](https://github.com/uugear/UUGear/wiki/How-to-setup-the-environment%3F)
